@@ -1,0 +1,36 @@
+# ☕ Brew Bliss Cafe Website
+
+A modern, responsive and interactive cafe website
+developed using HTML, CSS and JavaScript.
+
+## 🌟 Features
+
+- Beautiful cafe homepage
+- Attractive coffee shop images
+- Responsive navigation bar
+- Interactive food and coffee menu
+- Menu category filtering
+- Add to Cart functionality
+- Automatic price calculation
+- Shopping cart management
+- Cafe image gallery
+- Customer reviews section
+- Table reservation form
+- Dark mode functionality
+- Mobile-friendly design
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Google Fonts
+- Unsplash Images
+
+## 📂 Project Structure
+
+```text
+brew-bliss-cafe/
+│
+├── index.html
+└── README.md
